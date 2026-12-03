@@ -49,6 +49,16 @@ A aplicação usa caminhos relativos à raiz do projeto. Execute-a a partir dess
       controller/ControladorVotacao.java fluxo de votação
       view/                             interface gráfica Swing, urna e apuração
 
+## Firebase
+
+### Candidatos
+
+![Candidatos cadastrados no Firebase](foto_firebase1.jpeg)
+
+### Votos
+
+![Votos registrados no Firebase](foto_firebase2.jpeg)
+
 ## Validação
 
 O comando `.\run-local.ps1` compila e executa a versão local sem depender das credenciais
